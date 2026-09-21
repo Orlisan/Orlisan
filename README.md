@@ -6,6 +6,6 @@
           at io.github.orlisan.MakeOthersEnviousOfMe.tellAboutYourSuperiority(MakeOthersEnviousOfMe.kt:2147483647)
       """
     val hobby = "stay alive"
-    val val2 = "after a month, I realized that inside val1, I called the constant val1 \'variable\'"
+    val val2 = "after a month, I realized that inside val1, I called the constant val1 'variable'"
 }
 ```

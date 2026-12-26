@@ -7,5 +7,14 @@
       """
     val hobby = "stay alive"
     val val2 = "after a month, I realized that inside val1, I called the constant val1 'variable'"
+    val val3 = "i'm too lazy to give val1 a non banal joke"
+    
+    :)
+
+    val thisObjectStackTrace = 
+       """Syntax error: Expecting member declaration.
+          Syntax error: Expecting member declaration.
+          """ + ("𝐇𝐚𝐩𝐩𝐢𝐧𝐞𝐬𝐬 𝐢𝐬 𝐚 𝙎𝙮𝙣𝙩𝙖𝙭 𝙀𝙧𝙧𝙤𝙧")
+   
 }
 ```

@@ -11,15 +11,14 @@
     
     :)
 
-    val thisObjectStackTrace:Nothing = 
+    val thisObjectCompilationErrors = 
        """
 Syntax error: Expecting member declaration.
 Syntax error: Expecting member declaration.
-Unresolved reference 'TooMuchBanalHumorException'.
-Type mismatch: inferred type is '??? (Unresolved name: TooMuchBanalHumorException)', but 'Throwable' was expected.
-          """ so "𝐇𝐚𝐩𝐩𝐢𝐧𝐞𝐬𝐬 𝐢𝐬 𝐚 𝐒𝐲𝐧𝐭𝐚𝐱 𝐄𝐫𝐫𝐨𝐫"
+		"""  so
+    "Happiness is a Syntax Error"
    
 }
- infix fun String.so(s:String):Nothing = throw TooMuchBanalHumorException()
+external infix fun String.so(s:String):String
  
 ```

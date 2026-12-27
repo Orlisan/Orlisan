@@ -15,10 +15,10 @@
        """
 Syntax error: Expecting member declaration.
 Syntax error: Expecting member declaration.
-		"""  so
+		"""  ērgō
     "Happiness is a Syntax Error"
    
 }
-external infix fun String.so(s:String):String
+external infix fun String.ērgō(s:String):String
  
 ```
